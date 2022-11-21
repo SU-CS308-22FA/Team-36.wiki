@@ -1,4 +1,4 @@
-# The following are our UML Diagrams
+# The following are my UML Diagrams
 
 > Sprint 1:
 
